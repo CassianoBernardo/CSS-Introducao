@@ -17,6 +17,10 @@
   }
 }
 
+.counter-green {
+  background: #d7f5d8;
+}
+
 .hero {
   position: relative;
 

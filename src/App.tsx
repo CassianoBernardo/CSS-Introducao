@@ -15,7 +15,7 @@ function App() {
         </div>
         <button
           type="button"
-          className="counter"
+          className={`counter ${count >= 10 ? 'counter-green' : ''}`}
           onClick={() => setCount((count) => count + 1)}
         >
           A contagem é {count}
